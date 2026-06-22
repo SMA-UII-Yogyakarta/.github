@@ -58,7 +58,10 @@ SMA-UII-Yogyakarta/
   <hr />
   <p>
     <strong>SMA UII Yogyakarta</strong><br />
-    Jl. Kaliurang Km. 14,5, Krawitan, Umbulmartani, Ngemplak, Sleman, DI Yogyakarta 55584<br />
-    Telp: (0274) 881xxx | Email: info@sma-uii.sch.id
+    Jl. Taman Siswa No.158, Wirogunan, Mergangsan, Kota Yogyakarta, DIY 55151<br />
+    Telp: (0274) 489693<br />
+    <a href="https://www.instagram.com/smauiiofficial/">📸 Instagram</a> ·
+    <a href="https://www.youtube.com/channel/UCaLhqaoGXpLHK-KlTwiS8aw">▶️ YouTube</a> ·
+    <a href="https://www.tiktok.com/@smauiiofficial">🎵 TikTok</a>
   </p>
 </div>

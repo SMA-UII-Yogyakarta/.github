@@ -102,7 +102,7 @@ mencegah perjualbelian ilegal pihak ketiga di luar kesepakatan.
 
 | | |
 |---|---|
-| **SMA UII Yogyakarta** | Jl. Kaliurang Km. 14,5, Umbulmartani, Ngemplak, Sleman, DIY 55584 |
+| **SMA UII Yogyakarta** | Jl. Taman Siswa No.158, Wirogunan, Mergangsan, Kota Yogyakarta, DIY 55151 — Telp: (0274) 489693 |
 | **PT Koneksi Jaringan Indonesia** | Mitra resmi pengembangan & pengelolaan teknologi |
 | **Support Teknis** | Hubungi tim IT Support SMA UII melalui PT Koneksi Jaringan Indonesia |
 
@@ -113,6 +113,11 @@ mencegah perjualbelian ilegal pihak ketiga di luar kesepakatan.
     <a href="https://github.com/SMA-UII-Yogyakarta/.github">📘 Repositori ini</a> ·
     <a href="https://github.com/SMA-UII-Yogyakarta/aksesekolah">📚 Monorepo SMART Absen</a> ·
     <a href="https://github.com/SMA-UII-Yogyakarta/core">⚡ Backend API</a>
+  </p>
+  <p>
+    <a href="https://www.instagram.com/smauiiofficial/">📸 Instagram</a> ·
+    <a href="https://www.youtube.com/channel/UCaLhqaoGXpLHK-KlTwiS8aw">▶️ YouTube</a> ·
+    <a href="https://www.tiktok.com/@smauiiofficial">🎵 TikTok</a>
   </p>
   <p><sub>🏫 SMA UII Yogyakarta — Smart School, Bright Future</sub></p>
 </div>
