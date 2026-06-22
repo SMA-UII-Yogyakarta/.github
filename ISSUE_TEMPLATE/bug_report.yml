@@ -1,0 +1,70 @@
+name: Bug Report
+description: Laporkan bug atau masalah pada sistem
+title: "[Bug]: "
+labels: [bug]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih telah melaporkan bug. Mohon isi detail di bawah ini.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Ringkasan Bug
+      description: Deskripsi singkat tentang bug
+      placeholder: "Misal: Halaman presensi error 500 saat submit foto"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Langkah Reproduksi
+      description: Langkah-langkah untuk memunculkan bug
+      placeholder: |
+        1. Buka halaman ...
+        2. Klik tombol ...
+        3. Scroll ke ...
+        4. Lihat error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Perilaku yang Diharapkan
+      description: Apa yang seharusnya terjadi
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Perilaku Aktual
+      description: Apa yang benar-benar terjadi
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Tingkat Keparahan
+      options:
+        - Blocker — sistem tidak berfungsi
+        - Critical — fitur utama terganggu
+        - Major — fitur terganggu tapi ada workaround
+        - Minor — bug kosmetik/non-fungsional
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Lingkungan
+      description: Browser, OS, versi aplikasi
+      placeholder: "Chrome 120 / Windows 11 / Laravel 13"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Log / Screenshot
+      description: Tempel error log atau screenshot jika ada
+      render: shell

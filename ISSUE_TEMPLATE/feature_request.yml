@@ -1,0 +1,58 @@
+name: Feature Request
+description: Ajukan ide atau permintaan fitur baru
+title: "[Feature]: "
+labels: [enhancement]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ceritakan ide fitur yang kamu inginkan.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Judul Fitur
+      description: Nama singkat fitur
+      placeholder: "Export laporan ke PDF"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Masalah yang Ingin Diselesaikan
+      description: Apa yang kurang dari sistem saat ini?
+      placeholder: "Saat ini laporan hanya bisa dilihat di layar, tidak bisa diunduh."
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solusi yang Diusulkan
+      description: Bagaimana fitur ini seharusnya bekerja
+      placeholder: "Tambah tombol 'Export PDF' di halaman laporan yang langsung mendownload file."
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatif
+      description: Solusi lain yang sudah dipertimbangkan
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioritas
+      options:
+        - High — sangat dibutuhkan
+        - Medium — nice to have
+        - Low — bisa ditunda
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Konfirmasi
+      options:
+        - label: Saya sudah mencari issue serupa dan tidak menemukannya
+          required: true
